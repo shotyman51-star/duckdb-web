@@ -91,10 +91,10 @@ docs:
     https://github.com/Mjboothaus/duckdb-healthkit-export — tag **v0.4.0**. Optional Python
     helpers in-repo are **not** part of this extension binary.
 
-extension_star_count: 1
-extension_star_count_pretty: 1
-extension_download_count: 894
-extension_download_count_pretty: 894
+extension_star_count: 2
+extension_star_count_pretty: 2
+extension_download_count: 849
+extension_download_count_pretty: 849
 image: '/images/community_extensions/social_preview/preview_community_extension_healthkit_export.png'
 layout: community_extension_doc
 ---
